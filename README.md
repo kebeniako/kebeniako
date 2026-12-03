@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/" alt="Niako Kebe, Junior Data Engineer" width="100%"/>
+<img src="assets/banner.svg" alt="Niako Kebe, Junior Data Engineer" width="100%"/>
 
 <a href="https://github.com/kebeniako">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+Pipelines+%26+Data+Lakehouse;Spark+%C2%B7+Airflow+%C2%B7+dbt+%C2%B7+Kafka+%C2%B7+Iceberg;Architecture+Medallion+%3A+Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Ouverte+aux+opportunit%C3%A9s+en+Data+Engineering" alt="Typing SVG" />
