@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td width="42%" align="center" valign="middle">
-<img src="assets/about-photo.svg" alt="Niako Kebe, Junior Data Engineer" width="100%"/>
+<img src="assets/à propos.svg" alt="Niako Kebe, Junior Data Engineer" width="100%"/>
 </td>
 <td width="58%" valign="middle">
 <h3>Qui suis-je ?</h3>
