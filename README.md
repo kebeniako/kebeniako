@@ -6,7 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+Pipelines+%26+Data+Lakehouse;Spark+%C2%B7+Airflow+%C2%B7+dbt+%C2%B7+Kafka+%C2%B7+Iceberg;Architecture+Medallion+%3A+Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Ouverte+aux+opportunit%C3%A9s+en+Data+Engineering" alt="Typing SVG" />
 </a>
 
-**Dakar, Sénégal** · En recherche d'une opportunité en Data Engineering
+**Dakar, Sénégal**· En recherche d'une opportunité en Data Engineering, BI, Data Analyst : poste, stage ou mission.
+
+**Un projet data en vue**? Travaillons ensemble. Écrivez-moi : kebeniako17@gmail.com
+ 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Niako_Kebe-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niako-kebe-60819a284/)
 [![Email](https://img.shields.io/badge/Email-kebeniako17%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kebeniako17@gmail.com)
@@ -90,7 +93,6 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
 <table>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://nawafiro.vercel.app/dashboard"><img src="assets/projects/nawafiro.png" alt="Nawafiro, tableau de bord de gestion commerciale" width="100%"/></a>
       <a href="https://nawafiro.vercel.app/dashboard"><img src="assets/projects/card-nawafiro.svg" alt="Nawafiro" width="100%"/></a>
     </td>
   </tr>
@@ -157,15 +159,7 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
 
 </div>
 
----
 
-## 💼 Expérience
-
-**Data Analyst, freelance** · Déc. 2024 – Mars 2025
-Collecte et préparation de données hétérogènes, analyse exploratoire, développement de tableaux de bord Power BI et création d'indicateurs décisionnels.
-
-**Développeuse Backend, stage de fin de licence, Yaatout SARL** · Sept. 2023 – Avril 2024
-Conception d'APIs REST avec Java / Spring Boot, conteneurisation et intégration CI/CD avec Docker et Jenkins.
 
 ---
 
@@ -203,12 +197,6 @@ Conception d'APIs REST avec Java / Spring Boot, conteneurisation et intégration
   </tr>
 </table>
 
----
-
-## 🎓 Formation
-
-- **Master 1 : Data Engineering et Intelligence Artificielle**, 2025 – 2026
-- **Licence en Informatique, parcours Génie Logiciel**, 2021 – 2024
 
 ---
 
@@ -224,7 +212,7 @@ Conception d'APIs REST avec Java / Spring Boot, conteneurisation et intégration
 
 ## 📬 Contact
 
-Je suis ouverte aux opportunités en Data Engineering : poste, stage ou mission.
+Je suis ouverte aux opportunités en Data Engineering , BI , Data Analyste  : poste, stage ou mission.
 
 [kebeniako17@gmail.com](mailto:kebeniako17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/niako-kebe-60819a284/)
 
