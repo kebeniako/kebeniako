@@ -8,7 +8,7 @@
 
 **Dakar, Sénégal**· En recherche d'une opportunité en Data Engineering, BI, Data Analyst : poste, stage ou mission.
 
-**Un projet data en vue**? Travaillons ensemble. Écrivez-moi : kebeniako17@gmail.com
+**Un projet data en vue**?  Travaillons ensemble. Écrivez-moi : kebeniako17@gmail.com
  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Niako_Kebe-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niako-kebe-60819a284/)
