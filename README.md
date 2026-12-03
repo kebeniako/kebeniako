@@ -14,7 +14,7 @@
 [![Email](https://img.shields.io/badge/Email-kebeniako17%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kebeniako17@gmail.com)
 [![Projets Data](https://img.shields.io/badge/Projets_Data_Engineering-voir-FBBF24?style=for-the-badge&logo=apachespark&logoColor=black)](#-projets-data-engineering)
 
-[À propos](#-à-propos) · [Projets Data](#-projets-data-engineering) · [Expertise](#-domaines-dexpertise) · [Applications web](#-applications-web) · [Compétences](#-compétences-techniques) · [Expérience](#-expérience) · [Certifications](#-certifications) · [Contact](#-contact)
+[À propos](#-à-propos) · [Projets Data](#-projets-data-engineering) · [Expertise](#-domaines-dexpertise) · [Applications web](#-applications-web) · [Compétences](#-compétences-techniques) · [Feuille de route](#-feuille-de-route) · [Expérience](#-expérience) · [Certifications](#-certifications) · [Contact](#-contact)
 
 </div>
 
@@ -157,6 +157,19 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Feuille de route
+
+Mon stack actuel est la base. Voici les outils que je vise ensuite, ceux que les équipes data utilisent à grande échelle : **je les travaille pour passer de mes plateformes locales au cloud et à la production.**
+
+| Axe | Outils visés | Objectif concret |
+|---|---|---|
+| **Cloud en pratique** | ![S3](https://img.shields.io/badge/S3-objectif-lightgrey?style=flat-square&logo=amazons3&logoColor=569A31) ![Glue](https://img.shields.io/badge/Glue-objectif-lightgrey?style=flat-square&logo=amazonaws&logoColor=FF9900) ![Athena](https://img.shields.io/badge/Athena-objectif-lightgrey?style=flat-square&logo=amazonaws&logoColor=FF9900) ![Redshift](https://img.shields.io/badge/Redshift-objectif-lightgrey?style=flat-square&logo=amazonredshift&logoColor=8C4FFF) | Refaire un de mes pipelines sur AWS, de l'ingestion à l'analyse |
+| **Lakehouse managé** | ![Databricks](https://img.shields.io/badge/Databricks-objectif-lightgrey?style=flat-square&logo=databricks&logoColor=FF3621) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-objectif-lightgrey?style=flat-square&logo=delta&logoColor=00ADD4) | Comparer avec mon approche Iceberg + Spark ouverte |
+| **Infrastructure et CI/CD** | ![Terraform](https://img.shields.io/badge/Terraform-objectif-lightgrey?style=flat-square&logo=terraform&logoColor=7B42BC) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-objectif-lightgrey?style=flat-square&logo=githubactions&logoColor=2088FF) | Provisionner l'infra en code et automatiser tests et déploiements |
+| **Qualité des données** | ![Great Expectations](https://img.shields.io/badge/Great_Expectations-objectif-lightgrey?style=flat-square) ![dbt tests](https://img.shields.io/badge/dbt_tests-objectif-lightgrey?style=flat-square&logo=dbt&logoColor=FF694B) | Rendre mes contrôles qualité mesurables à chaque couche |
 
 ---
 
