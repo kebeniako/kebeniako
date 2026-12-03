@@ -22,11 +22,22 @@
 
 ## 👩🏾‍💻 À propos
 
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <img src="assets/about.svg" alt="Illustration : Niako au travail devant son ordinateur" width="100%"/>
+    </td>
+    <td width="58%" valign="middle">
+
 Je suis **Junior Data Engineer**, orientée conception, développement et industrialisation de pipelines de données et d'architectures **Data Lakehouse**. Je travaille sur l'ensemble du cycle de vie de la donnée : **ingestion, transformation, orchestration, modélisation et mise à disposition pour l'analyse**, avec des contrôles qualité à chaque couche.
 
 J'ai aussi une expérience en analyse de données (Power BI) et en développement backend, ce qui me permet de dialoguer aussi bien avec les équipes techniques qu'avec les équipes métier.
 
 Je souhaite aujourd'hui mettre ces compétences au service de **projets Data Engineering concrets**, tout en approfondissant les architectures Big Data, le Cloud et les plateformes de données modernes.
+
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -182,7 +193,7 @@ Mon stack actuel est la base. Voici les outils que je vise ensuite, ceux que les
         <img src="assets/cert-aws.svg" alt="AWS Cloud Practitioner Essentials" width="100%"/>
       </a>
       <br/><b>AWS Cloud Practitioner Essentials</b>
-      <br/>AWS Training &amp; Certification 
+      <br/>AWS Training &amp; Certification · Déc. 2026
       <br/>Fondamentaux du Cloud AWS
       <br/><a href="certificates/AWS_Cloud_Practitioner_Essentials.pdf">Certificat (PDF)</a>
     </td>
@@ -191,7 +202,7 @@ Mon stack actuel est la base. Voici les outils que je vise ensuite, ceux que les
         <img src="assets/cert-google.svg" alt="Google Data Analytics Professional Certificate" width="100%"/>
       </a>
       <br/><b>Google Data Analytics Professional Certificate (v2)</b>
-      <br/>Google, via Coursera 
+      <br/>Google, via Coursera · Juil. 2025
       <br/>Préparation, analyse et visualisation de données
       <br/><a href="certificates/Google_Data_Analytics_Professional_Certificate.pdf">Certificat (PDF)</a> · <a href="https://www.credly.com/go/iiCrSNpY">Vérifier</a>
     </td>
@@ -200,7 +211,7 @@ Mon stack actuel est la base. Voici les outils que je vise ensuite, ceux que les
         <img src="assets/cert-ibm.svg" alt="Data Science Orientation" width="100%"/>
       </a>
       <br/><b>Data Science Orientation</b>
-      <br/>IBM, via Coursera 
+      <br/>IBM, via Coursera · Sept. 2025
       <br/>Introduction aux concepts et méthodes de la Data Science
       <br/><a href="certificates/Data_Science_Orientation.pdf">Certificat (PDF)</a> · <a href="https://www.credly.com/badges/52d26e5b-26fb-49a1-9321-72e57d1408a1">Vérifier</a>
     </td>
