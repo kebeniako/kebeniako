@@ -32,7 +32,7 @@
 <p>Je suis <b>Junior Data Engineer</b>, orientée conception, développement et industrialisation de pipelines de données et d'architectures <b>Data Lakehouse</b>. Je travaille sur l'ensemble du cycle de vie de la donnée : <b>ingestion, transformation, orchestration, modélisation et mise à disposition pour l'analyse</b>, avec des contrôles qualité à chaque couche.</p>
 <p>J'ai aussi une expérience en analyse de données (<b>Power BI</b>) et en développement backend, ce qui me permet de dialoguer aussi bien avec les équipes techniques qu'avec les équipes métier.</p>
 <p>Je souhaite aujourd'hui mettre ces compétences au service de projets <b>Data Engineering</b> concrets, tout en approfondissant les architectures <b>Big Data</b>, le <b>Cloud</b> et les plateformes de données modernes.</p>
-<a href="https://github.com/kebeniako?tab=repositories"><img src="https://img.shields.io/badge/Voir_mon_GitHub-%E2%86%92-0F2A5C?style=for-the-badge&logo=github&logoColor=F59E0B" alt="Voir mon GitHub"/></a>
+<a href="#-projets-data-engineering"><img src="https://img.shields.io/badge/Voir_mon_GitHub-%E2%86%93-0F2A5C?style=for-the-badge&logo=github&logoColor=F59E0B" alt="Voir mon GitHub"/></a>
 </td>
 </tr>
 </table>
