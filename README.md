@@ -6,10 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+Pipelines+%26+Data+Lakehouse;Spark+%C2%B7+Airflow+%C2%B7+dbt+%C2%B7+Kafka+%C2%B7+Iceberg;Architecture+Medallion+%3A+Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Ouverte+aux+opportunit%C3%A9s+en+Data+Engineering" alt="Typing SVG" />
 </a>
 
-**Dakar, Sénégal**· En recherche d'une opportunité en Data Engineering, BI, Data Analyst : poste, stage ou mission.
+**Dakar, Sénégal** · En recherche d'une opportunité en Data Engineering, BI, Data Analyst : poste, stage ou mission.
 
-**Un projet data en vue**?  Travaillons ensemble. Écrivez-moi : kebeniako17@gmail.com
- 
+**Un projet data en vue ? Travaillons ensemble.** Écrivez-moi : [kebeniako17@gmail.com](mailto:kebeniako17@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Niako_Kebe-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niako-kebe-60819a284/)
 [![Email](https://img.shields.io/badge/Email-kebeniako17%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kebeniako17@gmail.com)
@@ -74,9 +73,9 @@ Lakehouses, pipelines batch et temps réel, modélisation analytique.
 | **Data Engineering** | Pipelines ETL/ELT batch et temps réel, ingestion et transformation avec Python, SQL et PySpark |
 | **Data Lakehouse et Big Data** | Architecture Medallion (Bronze / Silver / Gold), Apache Iceberg, MinIO/S3, Project Nessie, traitement distribué avec Spark |
 | **Orchestration et Streaming** | Workflows avec Apache Airflow, traitement événementiel avec Kafka et Spark Structured Streaming |
-| **Data Warehouse et Modélisation** | Modélisation analytique avec dbt, couches RAW / STAGING / WAREHOUSE / MARTS, modèle en étoile, tables OBT |
+| **Data Warehouse et Modélisation** | Entrepôt de données Snowflake, modélisation analytique avec dbt, couches RAW / STAGING / WAREHOUSE / MARTS, modèle en étoile, tables OBT |
 | **Cloud et DevOps** | Fondamentaux du Cloud AWS, Docker, Docker Compose, Git, CI/CD avec Jenkins, Kubernetes |
-| **Data Analytics et BI** | Collecte, nettoyage, analyse exploratoire, détection de tendances, KPI et tableaux de bord Power BI et Streamlit |
+| **Data Analytics et BI** | Collecte, nettoyage, analyse exploratoire, détection de tendances, KPI et tableaux de bord Power BI et Apache Superset |
 | **Développement Backend** | APIs REST avec Java et Spring Boot, intégration de services, conteneurisation |
 
 ---
@@ -159,8 +158,6 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
 
 </div>
 
-
-
 ---
 
 ## 🏅 Certifications
@@ -197,7 +194,6 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
   </tr>
 </table>
 
-
 ---
 
 ## 🐍 Activité GitHub
@@ -212,7 +208,9 @@ Merci de l'intérêt que vous portez à mon travail ! N'hésitez pas à explorer
 
 ## 📬 Contact
 
-Je suis ouverte aux opportunités en Data Engineering , BI , Data Analyste  : poste, stage ou mission.
+Je suis ouverte aux opportunités en **Data Engineering, BI et Data Analyst** : poste, stage ou mission.
+
+**Un projet data en vue ? Travaillons ensemble.** Écrivez-moi : [kebeniako17@gmail.com](mailto:kebeniako17@gmail.com)
 
 [kebeniako17@gmail.com](mailto:kebeniako17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/niako-kebe-60819a284/)
 
