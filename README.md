@@ -23,20 +23,37 @@
 ## 👩🏾‍💻 À propos
 
 <table>
-  <tr>
-    <td width="42%" align="center" valign="middle">
-      <img src="assets/about.svg" alt="Illustration : Niako au travail devant son ordinateur" width="100%"/>
-    </td>
-    <td width="58%" valign="middle">
+<tr>
+<td width="42%" align="center" valign="middle">
+<img src="assets/about-photo.svg" alt="Niako Kebe, Junior Data Engineer" width="100%"/>
+</td>
+<td width="58%" valign="middle">
+<h3>Qui suis-je ?</h3>
+<p>Je suis <b>Junior Data Engineer</b>, orientée conception, développement et industrialisation de pipelines de données et d'architectures <b>Data Lakehouse</b>. Je travaille sur l'ensemble du cycle de vie de la donnée : <b>ingestion, transformation, orchestration, modélisation et mise à disposition pour l'analyse</b>, avec des contrôles qualité à chaque couche.</p>
+<p>J'ai aussi une expérience en analyse de données (<b>Power BI</b>) et en développement backend, ce qui me permet de dialoguer aussi bien avec les équipes techniques qu'avec les équipes métier.</p>
+<p>Je souhaite aujourd'hui mettre ces compétences au service de projets <b>Data Engineering</b> concrets, tout en approfondissant les architectures <b>Big Data</b>, le <b>Cloud</b> et les plateformes de données modernes.</p>
+<a href="https://github.com/kebeniako?tab=repositories"><img src="https://img.shields.io/badge/Voir_mon_GitHub-%E2%86%92-0F2A5C?style=for-the-badge&logo=github&logoColor=F59E0B" alt="Voir mon GitHub"/></a>
+</td>
+</tr>
+</table>
 
-Je suis **Junior Data Engineer**, orientée conception, développement et industrialisation de pipelines de données et d'architectures **Data Lakehouse**. Je travaille sur l'ensemble du cycle de vie de la donnée : **ingestion, transformation, orchestration, modélisation et mise à disposition pour l'analyse**, avec des contrôles qualité à chaque couche.
+## 🏅 Certifications
 
-J'ai aussi une expérience en analyse de données (Power BI) et en développement backend, ce qui me permet de dialoguer aussi bien avec les équipes techniques qu'avec les équipes métier.
-
-Je souhaite aujourd'hui mettre ces compétences au service de **projets Data Engineering concrets**, tout en approfondissant les architectures Big Data, le Cloud et les plateformes de données modernes.
-
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="certificates/AWS_Cloud_Practitioner_Essentials.pdf"><img src="assets/cert-card-aws.svg" alt="AWS Cloud Practitioner Essentials" width="100%"/></a>
+<br/><sub>Fondamentaux du Cloud AWS</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="certificates/Google_Data_Analytics_Professional_Certificate.pdf"><img src="assets/cert-card-google.svg" alt="Google Data Analytics Professional Certificate" width="100%"/></a>
+<br/><sub>Préparation, analyse et visualisation de données · <a href="https://www.credly.com/go/iiCrSNpY">Vérifier</a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="certificates/Data_Science_Orientation.pdf"><img src="assets/cert-card-ibm.svg" alt="IBM Data Science Orientation" width="100%"/></a>
+<br/><sub>Introduction à la Data Science · <a href="https://www.credly.com/badges/52d26e5b-26fb-49a1-9321-72e57d1408a1">Vérifier</a></sub>
+</td>
+</tr>
 </table>
 
 ---
@@ -181,42 +198,6 @@ Mon stack actuel est la base. Voici les outils que je vise ensuite, ceux que les
 | **Lakehouse managé** | ![Databricks](https://img.shields.io/badge/Databricks-objectif-lightgrey?style=flat-square&logo=databricks&logoColor=FF3621) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-objectif-lightgrey?style=flat-square&logo=delta&logoColor=00ADD4) | Comparer avec mon approche Iceberg + Spark ouverte |
 | **Infrastructure et CI/CD** | ![Terraform](https://img.shields.io/badge/Terraform-objectif-lightgrey?style=flat-square&logo=terraform&logoColor=7B42BC) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-objectif-lightgrey?style=flat-square&logo=githubactions&logoColor=2088FF) | Provisionner l'infra en code et automatiser tests et déploiements |
 | **Qualité des données** | ![Great Expectations](https://img.shields.io/badge/Great_Expectations-objectif-lightgrey?style=flat-square) ![dbt tests](https://img.shields.io/badge/dbt_tests-objectif-lightgrey?style=flat-square&logo=dbt&logoColor=FF694B) | Rendre mes contrôles qualité mesurables à chaque couche |
-
----
-
-## 🏅 Certifications
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="certificates/AWS_Cloud_Practitioner_Essentials.pdf">
-        <img src="assets/cert-aws.svg" alt="AWS Cloud Practitioner Essentials" width="100%"/>
-      </a>
-      <br/><b>AWS Cloud Practitioner Essentials</b>
-      <br/>AWS Training &amp; Certification · Déc. 2026
-      <br/>Fondamentaux du Cloud AWS
-      <br/><a href="certificates/AWS_Cloud_Practitioner_Essentials.pdf">Certificat (PDF)</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="certificates/Google_Data_Analytics_Professional_Certificate.pdf">
-        <img src="assets/cert-google.svg" alt="Google Data Analytics Professional Certificate" width="100%"/>
-      </a>
-      <br/><b>Google Data Analytics Professional Certificate (v2)</b>
-      <br/>Google, via Coursera · Juil. 2025
-      <br/>Préparation, analyse et visualisation de données
-      <br/><a href="certificates/Google_Data_Analytics_Professional_Certificate.pdf">Certificat (PDF)</a> · <a href="https://www.credly.com/go/iiCrSNpY">Vérifier</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="certificates/Data_Science_Orientation.pdf">
-        <img src="assets/cert-ibm.svg" alt="Data Science Orientation" width="100%"/>
-      </a>
-      <br/><b>Data Science Orientation</b>
-      <br/>IBM, via Coursera · Sept. 2025
-      <br/>Introduction aux concepts et méthodes de la Data Science
-      <br/><a href="certificates/Data_Science_Orientation.pdf">Certificat (PDF)</a> · <a href="https://www.credly.com/badges/52d26e5b-26fb-49a1-9321-72e57d1408a1">Vérifier</a>
-    </td>
-  </tr>
-</table>
 
 ---
 
